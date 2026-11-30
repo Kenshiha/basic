@@ -35,18 +35,14 @@ public class Tree {
         inorder(root.left);
         System.out.print(root.val + " ");
         inorder(root.right);
-
        // System.out.println("Iteration = " + loop++);
-
         //System.out.println();
     }
 
     public void preOrder(TreeNode root){          //root -> left -> right
-
         if(root == null){
             return;
         }
-
         System.out.print(root.val + " ");
         preOrder(root.left);
         preOrder(root.right);
@@ -57,24 +53,23 @@ public class Tree {
         if(root == null){
             return;
         }
-
         postOrder(root.left);
         postOrder(root.right);
         System.out.print(root.val + " ");
     }
-    public int bst(int[] arr,int target){
+    public int bst(int[] arr,int target) {
         int left = 0;
         int right = arr.length - 1;
 
-        while(left <= right){
-            int m = left + (right - left) / 2;
+        while (left < right){
+            int middle = left + (right - left) / 2;
 
-            if(arr[m] == target){
-                return m;
-            } else if (arr[m] < target) {
-                left = m+1;
-            }else{
-                right = m - 1;
+            if(arr[middle] == target){
+                return middle;
+            } else if (arr[middle] < target) {
+                left = middle + 1;
+            }else {
+                right = middle - 1;
             }
         }
         return -1;
