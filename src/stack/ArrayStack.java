@@ -15,8 +15,9 @@ public class ArrayStack {
 
     public void push(int val){
         if( top == capacity - 1){
+            System.out.println("Stack Overflow");
             throw new IndexOutOfBoundsException("Stack Overflow");
-            //System.out.println("Stack Overflow");
+
         }
         arr[++top] = val;
     }
@@ -48,6 +49,7 @@ public class ArrayStack {
             list.push(30);
             list.push(40);
             list.push(50);
+            list.push(60);
             list.pop();
             list.peep();
 
