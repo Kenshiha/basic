@@ -61,5 +61,6 @@ public class ClimbStairs {
         System.out.println(climbStairs(4));
         System.out.println(climbStairs(5));
         System.out.println(climbStairsSpace(6));
+        System.out.println(climbStairsRecursion(6));
     }
 }
