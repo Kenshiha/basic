@@ -55,7 +55,7 @@ public class Fibonacci {
     public static void main(String[] args){
         Fibonacci f = new Fibonacci();
         int res = f.fibonacci(6);
-        int res2 = f.fib(6)
+        int res2 = f.fib(6);
         System.out.println(res);
         System.out.println(res2);
     }
