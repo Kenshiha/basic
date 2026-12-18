@@ -2,7 +2,7 @@ package Algorithm;
 
 import java.util.Arrays;
 import java.util.PriorityQueue;
-
+// PRIM WAY TO FIND MINIMUL COST PATH
 public class Prim {
 
     static void prim(Graph graph){
@@ -45,7 +45,6 @@ public class Prim {
     }
 
     public static void main(String[] args){
-
         Graph g = new Graph(6);
 
         g.addEdge(0,1,7);
@@ -56,7 +55,5 @@ public class Prim {
         g.addEdge(4,5,5);
 
         prim(g);
-
-
     }
 }
