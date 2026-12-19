@@ -34,11 +34,11 @@ public class Graph {
     }
     void dfs(int vertex, boolean[] visited){
         visited[vertex] = true;
-        System.out.print(vertex + " ");
+        System.out.print(" " + vertex);
 
-        for(int neighbor : graph.get(vertex)){
-            if(!visited[neighbor]){
-                dfs(neighbor,visited);
+        for (int neighbor : graph.get(vertex)){
+            if (!visited[neighbor]){
+                dfs(neighbor, visited);
             }
         }
     }
@@ -53,13 +53,11 @@ public class Graph {
             int vertex = queue.poll();
             System.out.print(vertex + " ");
 
-
             for(int neighbor : graph.get(vertex)){
                 if(!visited[neighbor]){
 
                     visited[neighbor] = true;
                     queue.add(neighbor);
-
                 }
             }
         }
