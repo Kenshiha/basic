@@ -5,10 +5,13 @@ package Heap;
 //  for parent          (i - 1) / 2
 //  Last Leaf Node      (n / 2) - 1
 
+
+
 public class MaxHeap {
     private int[] heap;
     private int size;
     private int capacity;
+
 
     MaxHeap(int capacity){
         this.capacity = capacity;
