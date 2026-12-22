@@ -36,4 +36,7 @@ public class DisjointUnionSet {
             rank[rootA]++;
         }
     }
+    public static void main(String[] args){
+        DisjointUnionSet dsu = new DisjointUnionSet(5);
+    }
 }
