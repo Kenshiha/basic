@@ -38,5 +38,6 @@ public class DisjointUnionSet {
     }
     public static void main(String[] args){
         DisjointUnionSet dsu = new DisjointUnionSet(5);
+        dsu.union(2,3);
     }
 }
