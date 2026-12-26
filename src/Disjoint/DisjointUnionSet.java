@@ -41,5 +41,6 @@ public class DisjointUnionSet {
         dsu.union(2,3);
         dsu.union(1,4);
         dsu.union(2,4);
+        dsu.union(2,1);
     }
 }
