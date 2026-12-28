@@ -19,6 +19,12 @@ public class DisjointUnionSet {
         }
         return parent[x];
     }
+    private int findy(int y){
+        if(parent[y] != y){
+            parent[y] = findy(parent[y]);
+        }
+        return parent[y];
+    }
 
     public void union(int a, int b){
         int rootA = find(a);
@@ -29,7 +35,8 @@ public class DisjointUnionSet {
         }
         if(rank[rootA] > rank[rootB]){
             parent[rootB] = rootA;
-        } else if (rank[rootB] > rank[rootA]) {
+        }
+        else if (rank[rootB] > rank[rootA]) {
             parent[rootA] = rootB;
         }else{
             parent[rootB] = rootA;
