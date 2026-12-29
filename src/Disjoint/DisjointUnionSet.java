@@ -19,12 +19,12 @@ public class DisjointUnionSet {
         }
         return parent[x];
     }
-    private int findy(int y){
-        if(parent[y] != y){
-            parent[y] = findy(parent[y]);
-        }
-        return parent[y];
-    }
+//    private int findy(int y){
+//        if(parent[y] != y){
+//            parent[y] = findy(parent[y]);
+//        }
+//        return parent[y];
+//    }
 
     public void union(int a, int b){
         int rootA = find(a);
