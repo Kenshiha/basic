@@ -63,6 +63,10 @@ public class Graph {
     }
 
 
+    public void something(int x){
+        System.out.println("hey do something");
+    }
+
     public static void main(String[] args){
 
         Graph g = new Graph(5);
